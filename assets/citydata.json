@@ -1,0 +1,74 @@
+[
+  {
+    "cityName": "London",
+    "countryName": "United Kingdom",
+    "cityImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/640px-London_Skyline_%28125508655%29.jpeg",
+    "cityDescription": "London, the capital of England and the United Kingdom, is a 21st-century city with history stretching back to Roman times. At its centre stand the imposing Houses of Parliament, the iconic ‘Big Ben’ clock tower and Westminster Abbey, site of British monarch coronations. London boasts world-class museums, iconic landmarks like Buckingham Palace, and vibrant cultural experiences.",
+    "packageServices": ["Roundtrip Flights", "7 Nights Hotel Accommodation", "Daily Breakfast", "London Pass (Access to 80+ Attractions)", "Hop-on Hop-off Bus Tour", "Thames River Cruise"],
+    "packagePrice": 1800,
+    "cityRating": 4.5
+  },
+  {
+    "cityName": "New York",
+    "countryName": "USA",
+    "cityImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg/800px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg",
+    "cityDescription": "New York City comprises 5 boroughs sitting where the Hudson River meets the Atlantic Ocean. At its core is Manhattan, a densely populated borough that’s among the world’s major commercial, financial and cultural centers. Its iconic sites include skyscrapers such as the Empire State Building and sprawling Central Park.",
+    "packageServices": ["Roundtrip Flights", "6 Nights Hotel Accommodation", "New York CityPASS", "Broadway Show Tickets", "Statue of Liberty Ferry", "Museum of Modern Art (MoMA) Entry"],
+    "packagePrice": 2200,
+    "cityRating": 4.3
+  },
+  {
+    "cityName": "Tokyo",
+    "countryName": "Japan",
+    "cityImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/640px-Skyscrapers_of_Shinjuku_2009_January.jpg",
+    "cityDescription": "Tokyo, Japan’s busy capital, blends the ultramodern and the traditional, from neon-lit skyscrapers to historic temples. The opulent Meiji Shinto shrine is known for its towering gate and surrounding woods. The Imperial Palace sits amid large public gardens. Tokyo is renowned for its diverse culinary scene, vibrant pop culture, and efficient public transport.",
+    "packageServices": ["Roundtrip Flights", "7 Nights Hotel Accommodation", "Japan Rail Pass", "Tokyo Skytree Tickets", "Robot Restaurant Show", "Traditional Tea Ceremony"],
+    "packagePrice": 2500,
+    "cityRating": 4.6
+  },
+  {
+    "cityName": "Mumbai",
+    "countryName": "India",
+    "cityImage": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/40/ce/c3/mumbai-marine-drive-along.jpg?w=600&h=-1&s=1",
+    "cityDescription": "Mumbai (formerly Bombay), on India's west coast, is a sprawling metropolis and the country's financial center. It's also the heart of the Bollywood film industry. Mumbai's iconic Gateway of India monument overlooks the Arabian Sea. The city offers a mix of historic architecture, bustling markets, and diverse street food.",
+    "packageServices": ["Roundtrip Flights", "8 Nights Hotel Accommodation", "Bollywood Studio Tour", "Elephanta Caves Excursion", "Mumbai Street Food Tour", "Local Market Shopping"],
+    "packagePrice": 1500,
+    "cityRating": 4.9
+  },
+  {
+    "cityName": "Paris",
+    "countryName": "France",
+    "cityImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Paris_-_Eiffelturm_und_Marsfeld2.jpg/640px-Paris_-_Eiffelturm_und_Marsfeld2.jpg",
+    "cityDescription": "Paris, France's capital, is a major European city and a global center for art, fashion, gastronomy and culture. Its 19th-century cityscape is crisscrossed by wide boulevards and the River Seine. Beyond such landmarks as the Eiffel Tower and the 12th-century, Gothic Notre-Dame cathedral, the city is known for its cafe culture.",
+    "packageServices": ["Roundtrip Flights", "6 Nights Hotel Accommodation", "Paris Museum Pass", "Eiffel Tower Tickets", "Seine River Cruise", "Versailles Palace Tour"],
+    "packagePrice": 2000,
+    "cityRating": 4.1
+  },
+  {
+    "cityName": "Singapore",
+    "countryName": "Singapore",
+    "cityImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdR1JHl9EQfsZc8B0TMPMBFBFYl96cXJZAxw&s",
+    "cityDescription": "Singapore, an island city-state off southern Malaysia, is a global financial center with a tropical climate and diverse population. Its colonial core centers on the Padang, a cricket field since the 1830s and now flanked by grand buildings such as City Hall. Singapore is renowned for its cleanliness, efficient infrastructure, and multicultural cuisine.",
+    "packageServices": ["Roundtrip Flights", "5 Nights Hotel Accommodation", "Gardens by the Bay Tickets", "Universal Studios Singapore Entry", "Singapore Flyer Ride", "Sentosa Island Tour"],
+    "packagePrice": 2300,
+    "cityRating": 4.0
+  },
+  {
+    "cityName": "Los Angeles",
+    "countryName": "USA",
+    "cityImage": "https://cdn.hometogo.net/assets/media/pics/1200_628/611bd8dc03098.jpg",
+    "cityDescription": "Los Angeles is a sprawling Southern California city and the center of the nation’s film and television industry. Near its iconic Hollywood sign, studios such as Paramount Pictures, Universal and Warner Brothers offer behind-the-scenes tours. LA is known for its beaches, museums, and diverse neighborhoods.",
+    "packageServices": ["Roundtrip Flights", "6 Nights Hotel Accommodation", "Hollywood Walk of Fame Tour", "Universal Studios Hollywood Tickets", "Santa Monica Pier Visit", "Griffith Observatory Experience"],
+    "packagePrice": 2100,
+    "cityRating": 4.0
+  },
+  {
+    "cityName": "Hong Kong",
+    "countryName": "China",
+    "cityImage": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/0c/30/1d/kowloon-city.jpg?w=900&h=500&s=1",
+    "cityDescription": "Hong Kong, officially the Hong Kong Special Administrative Region of the People's Republic of China, is a city and special administrative region of China on the eastern Pearl River Delta in South China. With over 7.5 million residents of various nationalities in a 1,104-square-kilometre territory, Hong Kong is one of the most densely populated places in the world.",
+    "packageServices": ["Roundtrip Flights", "7 Nights Hotel Accommodation", "Victoria Peak Tram Tickets", "Hong Kong Disneyland Tickets", "Star Ferry Ride", "Local Food Tasting Tour"],
+    "packagePrice": 1900,
+    "cityRating": 3.8
+  }
+]

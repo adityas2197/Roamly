@@ -1,0 +1,458 @@
+{
+  "hotels": [
+    {
+      "hotelName": "The Ritz-Carlton, London",
+      "hotelPrice": 550,
+      "hotelLocation": "150 Piccadilly, London W1J 9BR, UK",
+      "cityName": "London",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Buckingham Palace", "British Museum", "National Gallery"],
+      "amenities": ["Spa", "Restaurant", "Concierge", "Free Wi-Fi"],
+      "hotelImage": "https://www.thecaterer.com/AcuCustom/Sitename/DAM/055/RIoQXxyuTgyu3JRfv3zI.jpg"
+    },
+    {
+      "hotelName": "The Savoy",
+      "hotelPrice": 480,
+      "hotelLocation": "Strand, London WC2R 0EZ, UK",
+      "cityName": "London",
+      "hotelRating": 4.7,
+      "nearbyAttractions": ["Covent Garden", "London Eye", "Trafalgar Square"],
+      "amenities": ["Pool", "Fitness Center", "Bar", "Room Service"],
+      "hotelImage": "https://press.thesavoylondon.com/wp-content/uploads/2023/08/bc952131c0da2a0370aa880a9143bcd7-2000x1500.jpg.webp"
+    },
+    {
+      "hotelName": "Shangri-La Hotel at The Shard, London",
+      "hotelPrice": 620,
+      "hotelLocation": "31 St Thomas St, London SE1 9QU, UK",
+      "cityName": "London",
+      "hotelRating": 4.9,
+      "nearbyAttractions": ["Tower of London", "Borough Market", "Shakespeare's Globe"],
+      "amenities": ["Sky Pool", "Fine Dining", "Panoramic Views", "24-hour Reception"],
+      "hotelImage": "https://www.hardwoodtimbersales.com/wp-content/uploads/2018/08/The-Shard-London.jpg"
+    },
+    {
+      "hotelName": "The Langham, London",
+      "hotelPrice": 450,
+      "hotelLocation": "1C Portland Pl, London W1B 1JA, UK",
+      "cityName": "London",
+      "hotelRating": 4.6,
+      "nearbyAttractions": ["Oxford Street", "Regent's Park", "Madame Tussauds"],
+      "amenities": ["Afternoon Tea", "Health Club", "Business Center", "Valet Parking"],
+      "hotelImage": "https://upload.wikimedia.org/wikipedia/commons/d/df/Langham_london.jpg"
+    },
+    {
+      "hotelName": "The Dorchester",
+      "hotelPrice": 580,
+      "hotelLocation": "Park Ln, London W1K 1QA, UK",
+      "cityName": "London",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Hyde Park", "Harrods", "Victoria and Albert Museum"],
+      "amenities": ["Michelin-starred Restaurant", "Spa", "Garden Terrace", "Pet-Friendly"],
+      "hotelImage": "https://c8.alamy.com/comp/RBCEXM/the-dorchester-hotel-park-lane-london-uk-RBCEXM.jpg"
+    },
+    {
+      "hotelName": "The Plaza Hotel",
+      "hotelPrice": 600,
+      "hotelLocation": "5th Ave at Central Park South, New York, NY 10019, USA",
+      "cityName": "New York",
+      "hotelRating": 4.7,
+      "nearbyAttractions": ["Central Park", "Times Square", "Metropolitan Museum of Art"],
+      "amenities": ["Afternoon Tea", "Champagne Bar", "Fitness Center", "Concierge"],
+      "hotelImage": "https://stories.forbestravelguide.com/wp-content/uploads/2015/08/FTGBlog-ThePlazasNewLegacySuites-Exterior-FairmontRafflesHotelsInternationalInc.jpg"
+    },
+    {
+      "hotelName": "The St. Regis New York",
+      "hotelPrice": 520,
+      "hotelLocation": "2 E 55th St, New York, NY 10022, USA",
+      "cityName": "New York",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Fifth Avenue Shopping", "Museum of Modern Art (MoMA)", "Rockefeller Center"],
+      "amenities": ["Butler Service", "Fine Dining", "Spa", "Business Center"],
+      "hotelImage": "https://www.healthylivingandtravel.com/wp-content/uploads/2024/09/st-regis-toronto-exterior-1.jpeg"
+    },
+
+    {
+      "hotelName": "Four Seasons Hotel New York Downtown",
+      "hotelPrice": 580,
+      "hotelLocation": "27 Barclay St, New York, NY 10007, USA",
+      "cityName": "New York",
+      "hotelRating": 4.9,
+      "nearbyAttractions": ["One World Trade Center", "9/11 Memorial & Museum", "Wall Street"],
+      "amenities": ["Indoor Pool", "Spa", "Restaurant", "24-hour Room Service"],
+      "hotelImage": "https://www.hauteresidence.com/wp-content/uploads/2016/07/Exterioir.jpg"
+    },
+    {
+      "hotelName": "The Carlyle, A Rosewood Hotel",
+      "hotelPrice": 490,
+      "hotelLocation": "35 E 76th St, New York, NY 10021, USA",
+      "cityName": "New York",
+      "hotelRating": 4.6,
+      "nearbyAttractions": ["Central Park", "Metropolitan Museum of Art", "Madison Avenue Shopping"],
+      "amenities": ["Bemelman's Bar", "Fitness Center", "Concierge", "Pet-Friendly"],
+      "hotelImage": "https://ik.imgkit.net/3vlqs5axxjf/external/ik-seo/https://www.cfmedia.vfmleonardo.com/imageRepo/7/0/119/636/520/Aeriel_Shot_(Justin_Bare)_O/The-Carlyle-A-Rosewood-Hotel-Exterior.jpg?tr=w-780%2Ch-437%2Cfo-auto"
+    },
+    {
+      "hotelName": "1 Hotel Central Park",
+      "hotelPrice": 420,
+      "hotelLocation": "1414 Avenue of the Americas, New York, NY 10019, USA",
+      "cityName": "New York",
+      "hotelRating": 4.5,
+      "nearbyAttractions": ["Central Park", "Carnegie Hall", "Broadway Theatre District"],
+      "amenities": ["Farm-to-Table Restaurant", "Fitness Center", "Lobby Farmstand", "Eco-Friendly"],
+      "hotelImage": "https://www.new-york-hotels-list.com/data/Imgs/OriginalPhoto/2612/261281/261281285/img-1-hotel-central-park-new-york-100.JPEG"
+    },
+    {
+      "hotelName": "The Peninsula Tokyo",
+      "hotelPrice": 570,
+      "hotelLocation": "1-8-1 Yurakucho, Chiyoda City, Tokyo 100-0006, Japan",
+      "cityName": "Tokyo",
+      "hotelRating": 4.9,
+      "nearbyAttractions": ["Imperial Palace", "Ginza Shopping District", "Tokyo Tower"],
+      "amenities": ["Spa", "Indoor Pool", "Fine Dining", "Concierge"],
+      "hotelImage": "https://media.privateupgrades.com/_data/default-hotel_image/10/51282/the-peninsula-tokyo-1_1400x1400_auto.jpg"
+    },
+    {
+      "hotelName": "Park Hyatt Tokyo",
+      "hotelPrice": 600,
+      "hotelLocation": "3-7-1-2 Nishi Shinjuku, Shinjuku City, Tokyo 163-1055, Japan",
+      "cityName": "Tokyo",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Shinjuku Gyoen National Garden", "Tokyo Metropolitan Government Building", "Golden Gai"],
+      "amenities": ["New York Bar (featured in Lost in Translation)", "Spa", "Indoor Pool", "Fitness Center"],
+      "hotelImage": "https://holidayarchitects.co.uk/japan/wp-content/uploads/sites/22/2019/08/Park-Hyatt-Exterior-by-night.jpg"
+    },
+    {
+      "hotelName": "Mandarin Oriental, Tokyo",
+      "hotelPrice": 550,
+      "hotelLocation": "2-1-1 Nihonbashi Muromachi, Chuo City, Tokyo 103-8328, Japan",
+      "cityName": "Tokyo",
+      "hotelRating": 4.7,
+      "nearbyAttractions": ["Tokyo National Museum", "Senso-ji Temple", "Akihabara"],
+      "amenities": ["Fine Dining", "Spa", "Fitness Center", "Concierge"],
+      "hotelImage": "https://pic.japanholiday.com/Pmandarinoriental-banner.jpg"
+    },
+    {
+      "hotelName": "The Ritz-Carlton, Tokyo",
+      "hotelPrice": 580,
+      "hotelLocation": "Tokyo Midtown, 9-7-1 Akasaka, Minato City, Tokyo 107-6245, Japan",
+      "cityName": "Tokyo",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Roppongi Hills", "Tokyo Tower", "National Art Center Tokyo"],
+      "amenities": ["Spa", "Indoor Pool", "Fine Dining", "24-hour Room Service"],
+      "hotelImage": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1071442.jpg"
+    },
+
+    {
+      "hotelName": "Hotel Gajoen Tokyo",
+      "hotelPrice": 480,
+      "hotelLocation": "1-8-1 Shimomeguro, Meguro City, Tokyo 153-0064, Japan",
+      "cityName": "Tokyo",
+      "hotelRating": 4.6,
+      "nearbyAttractions": ["Meguro River", "Tokyo Photographic Art Museum", "Yakumo Saryo"],
+      "amenities": ["Traditional Japanese Gardens", "Museum", "Fine Dining", "Spa"],
+      "hotelImage": "https://c.min.ms/t/d/member/c/25/25512/pagegallery/1511027838/4c393bf7.jpg"
+    },
+    {
+      "hotelName": "Hotel Majestic Saigon",
+      "hotelPrice": 150,
+      "hotelLocation": "1 Dong Khoi Street, District 1, Ho Chi Minh City, Vietnam",
+      "cityName": "Ho Chi Minh City",
+      "hotelRating": 4.5,
+      "nearbyAttractions": ["Ben Thanh Market", "Notre-Dame Cathedral Basilica of Saigon", "Independence Palace"],
+      "amenities": ["Rooftop Bar", "Pool", "Restaurant", "Spa"],
+      "hotelImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/649494059.jpg?k=c2eabda4f3038915f3ee956911e93fb1c3236d3344bc3cb0c71e6c421accd949&o=&hp=1"
+    },
+    {
+      "hotelName": "The Reverie Saigon",
+      "hotelPrice": 250,
+      "hotelLocation": "22-36 Nguyen Hue Boulevard, District 1, Ho Chi Minh City, Vietnam",
+      "cityName": "Ho Chi Minh City",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Saigon Opera House", "Bitexco Financial Tower", "War Remnants Museum"],
+      "amenities": ["Luxury Spa", "Fine Dining", "Rooftop Pool", "Concierge"],
+      "hotelImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/261534199.jpg?k=a814e0ccf607d334377f8a6f2beba859066823e545c8004e61d5b0183a318287&o=&hp=1"
+    },
+    {
+      "hotelName": "Park Hyatt Saigon",
+      "hotelPrice": 220,
+      "hotelLocation": "2 Lam Son Square, District 1, Ho Chi Minh City, Vietnam",
+      "cityName": "Ho Chi Minh City",
+      "hotelRating": 4.7,
+      "nearbyAttractions": ["Saigon Square", "Reunification Palace", "Central Post Office"],
+      "amenities": ["Pool", "Fitness Center", "Restaurant", "Business Center"],
+      "hotelImage": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/4a/6a/7d/exterior.jpg?w=900&h=500&s=1"
+    },
+    {
+      "hotelName": "Hotel Des Arts Saigon - MGallery Collection",
+      "hotelPrice": 180,
+      "hotelLocation": "76-78 Nguyen Thi Minh Khai Street, District 3, Ho Chi Minh City, Vietnam",
+      "cityName": "Ho Chi Minh City",
+      "hotelRating": 4.6,
+      "nearbyAttractions": ["Jade Emperor Pagoda", "War Remnants Museum", "Tao Dan Park"],
+      "amenities": ["Rooftop Pool", "Art Gallery", "Restaurant", "Bar"],
+      "hotelImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/615867672.jpg?k=ddff80765beb0a975e61b157205a57feb31b8768a2d4797298f03027f86975d2&o=&hp=1"
+    },
+    {
+      "hotelName": "Liberty Central Saigon Riverside Hotel",
+      "hotelPrice": 130,
+      "hotelLocation": "17 Ton Duc Thang Street, District 1, Ho Chi Minh City, Vietnam",
+      "cityName": "Ho Chi Minh City",
+      "hotelRating": 4.4,
+      "nearbyAttractions": ["Bach Dang Wharf", "Nguyen Hue Walking Street", "Saigon River Cruise"],
+      "amenities": ["Rooftop Pool", "Fitness Center", "Restaurant", "Free Wi-Fi"],
+      "hotelImage": "https://ik.imgkit.net/3vlqs5axxjf/external/ik-seo/https://www.cfmedia.vfmleonardo.com/imageRepo/7/0/107/460/325/47828w_O/Liberty-Central-Saigon-Riverside-Exterior.jpg?tr=w-780%2Ch-437%2Cfo-auto"
+    },
+    {
+      "hotelName": "The Oberoi, Mumbai",
+      "hotelPrice": 300,
+      "hotelLocation": "Nariman Point, Mumbai 400021, India",
+      "cityName": "Mumbai",
+      "hotelRating": 4.9,
+      "nearbyAttractions": ["Gateway of India", "Elephanta Caves", "Chhatrapati Shivaji Maharaj Terminus"],
+      "amenities": ["Spa", "Pool", "Fine Dining", "24-hour Butler Service"],
+      "hotelImage": "https://www.oberoihotels.com/-/media/oberoi-hotels/website-images/the-oberoi-mumbai/gallery/featured/mumbai-gallery-featured-1-exterior-724x407.jpg?extension=webp"
+    },
+    {
+      "hotelName": "The Taj Mahal Palace, Mumbai",
+      "hotelPrice": 280,
+      "hotelLocation": "Apollo Bunder, Mumbai 400001, India",
+      "cityName": "Mumbai",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Gateway of India", "Colaba Causeway", "National Gallery of Modern Art"],
+      "amenities": ["Pool", "Spa", "Restaurants", "Historical Landmark"],
+      "hotelImage": "https://healinghotelsoftheworld.com/wp-content/uploads/2019/08/exterior-building-outside-city-healing-taj-mahal-palace-mumbai-hotel-india-1300x0-c-default.jpg"
+    },
+    {
+      "hotelName": "Four Seasons Hotel Mumbai",
+      "hotelPrice": 250,
+      "hotelLocation": "1/136, Dr. E Moses Rd, Worli, Mumbai 400018, India",
+      "cityName": "Mumbai",
+      "hotelRating": 4.7,
+      "nearbyAttractions": ["Haji Ali Dargah", "Worli Sea Face", "Siddhivinayak Temple"],
+      "amenities": ["Rooftop Bar", "Pool", "Spa", "Fitness Center"],
+      "hotelImage": "https://cdn.kiwicollection.com/media/property/PR005426/xl/005426-01-Dining-View-Four-Seasons-Mumbai.jpg?cb=1565285306"
+    },
+    {
+      "hotelName": "ITC Grand Central, Mumbai",
+      "hotelPrice": 200,
+      "hotelLocation": "Dr Babasaheb Ambedkar Road, Parel, Mumbai 400012, India",
+      "cityName": "Mumbai",
+      "hotelRating": 4.5,
+      "nearbyAttractions": ["Phoenix Marketcity", "Mahalakshmi Temple", "Shivaji Park"],
+      "amenities": ["Pool", "Spa", "Restaurants", "Business Center"],
+      "hotelImage": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/e0/d3/4e/hotel-facade-dusk-shot.jpg?w=900&h=500&s=1"
+    },
+    {
+      "hotelName": "The St. Regis Mumbai",
+      "hotelPrice": 230,
+      "hotelLocation": "462, Senapati Bapat Marg, Lower Parel, Mumbai 400013, India",
+      "cityName": "Mumbai",
+      "hotelRating": 4.6,
+      "nearbyAttractions": ["High Street Phoenix", "Mahalakshmi Race Course", "Nehru Science Centre"],
+      "amenities": ["Rooftop Bar", "Spa", "Fitness Center", "Concierge"],
+      "hotelImage": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/58/00/8a/view-from-the-city.jpg?w=900&h=500&s=1"
+    },
+
+    {
+      "hotelName": "The Peninsula Paris",
+      "hotelPrice": 650,
+      "hotelLocation": "19 Avenue Kléber, 75116 Paris, France",
+      "cityName": "Paris",
+      "hotelRating": 4.9,
+      "nearbyAttractions": ["Eiffel Tower", "Arc de Triomphe", "Champs-Élysées"],
+      "amenities": ["Rooftop Restaurant", "Spa", "Indoor Pool", "Fine Dining"],
+      "hotelImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/511769637.jpg?k=b0500d204eb5b949768fb50a961fc5a4d3fce989cb06d7a8c00f5ba6c03e270b&o=&hp=1"
+    },
+    {
+      "hotelName": "Hotel de Crillon, A Rosewood Hotel",
+      "hotelPrice": 600,
+      "hotelLocation": "10 Place de la Concorde, 75008 Paris, France",
+      "cityName": "Paris",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Place de la Concorde", "Louvre Museum", "Tuileries Garden"],
+      "amenities": ["Spa", "Courtyard Garden", "Fine Dining", "Concierge"],
+      "hotelImage": "https://cdn.kiwicollection.com/media/property/PR002869/xl/002869-01-Facade-Hotel%20de%20Crillon.jpg?cb=1613514399"
+    },
+    {
+      "hotelName": "Le Meurice",
+      "hotelPrice": 580,
+      "hotelLocation": "228 Rue de Rivoli, 75001 Paris, France",
+      "cityName": "Paris",
+      "hotelRating": 4.7,
+      "nearbyAttractions": ["Louvre Museum", "Tuileries Garden", "Place Vendôme"],
+      "amenities": ["Michelin-starred Restaurant", "Spa", "Fitness Center", "Afternoon Tea"],
+      "hotelImage": "https://www.dorchestercollection.com/media/ttcgqdz4/le-meurice-facade-10.jpg?width=746&height=810&rmode=crop"
+    },
+
+    {
+      "hotelName": "Four Seasons Hotel George V Paris",
+      "hotelPrice": 620,
+      "hotelLocation": "31 Avenue George V, 75008 Paris, France",
+      "cityName": "Paris",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Champs-Élysées", "Eiffel Tower", "Avenue Montaigne"],
+      "amenities": ["Floral Arrangements", "Michelin-starred Restaurants", "Spa", "Indoor Pool"],
+      "hotelImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/294102199.jpg?k=c6c79806fa7ba4510c8c8a886cd0597cde2fdfe954fa4198dfb32a078470bb09&o=&hp=1"
+    },
+    {
+      "hotelName": "Ritz Paris",
+      "hotelPrice": 700,
+      "hotelLocation": "15 Place Vendôme, 75001 Paris, France",
+      "cityName": "Paris",
+      "hotelRating": 4.9,
+      "nearbyAttractions": ["Place Vendôme", "Louvre Museum", "Tuileries Garden"],
+      "amenities": ["Spa", "Indoor Pool", "Restaurants", "Historical Landmark"],
+      "hotelImage": "https://cdn.kiwicollection.com/media/property/PR003451/xl/003451-07-Facade%20Vincent%20Leroux.jpg?cb=1494630535"
+    },
+    {
+      "hotelName": "The Fullerton Hotel Singapore",
+      "hotelPrice": 450,
+      "hotelLocation": "1 Fullerton Square, Singapore 049178, Singapore",
+      "cityName": "Singapore",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Merlion Park", "Gardens by the Bay", "Marina Bay Sands"],
+      "amenities": ["Infinity Pool", "Spa", "Fine Dining", "Concierge"],
+      "hotelImage": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/1f/14/45/the-fullerton-hotel-singapore.jpg?w=900&h=500&s=1"
+    },
+    {
+      "hotelName": "Marina Bay Sands",
+      "hotelPrice": 550,
+      "hotelLocation": "10 Bayfront Ave, Singapore 018956, Singapore",
+      "cityName": "Singapore",
+      "hotelRating": 4.7,
+      "nearbyAttractions": ["Gardens by the Bay", "Singapore Flyer", "ArtScience Museum"],
+      "amenities": ["Infinity Pool", "Casino", "Shopping Mall", "SkyPark"],
+      "hotelImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Marina_Bay_Sands_in_the_evening_-_20101120.jpg/800px-Marina_Bay_Sands_in_the_evening_-_20101120.jpg"
+    },
+    {
+      "hotelName": "Raffles Hotel Singapore",
+      "hotelPrice": 600,
+      "hotelLocation": "1 Beach Rd, Singapore 189673, Singapore",
+      "cityName": "Singapore",
+      "hotelRating": 4.9,
+      "nearbyAttractions": ["National Museum of Singapore", "CHIJMES", "Esplanade - Theatres on the Bay"],
+      "amenities": ["Singapore Sling", "Courtyard", "Spa", "Historical Landmark"],
+      "hotelImage": "https://media-cdn.tripadvisor.com/media/photo-s/2c/00/25/05/exterior.jpg"
+    },
+    {
+      "hotelName": "The Ritz-Carlton, Millenia Singapore",
+      "hotelPrice": 500,
+      "hotelLocation": "7 Raffles Ave, Singapore 039799, Singapore",
+      "cityName": "Singapore",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Singapore Flyer", "Marina Square", "Suntec City"],
+      "amenities": ["Pool", "Spa", "Fine Dining", "Art Collection"],
+      "hotelImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/553910434.jpg?k=0e03d4cf64fc39f0c68e1ef4bd62a90b86ca5ae256aeb789f4da37cd33d0ad8c&o=&hp=1"
+    },
+    {
+      "hotelName": "Shangri-La Hotel, Singapore",
+      "hotelPrice": 480,
+      "hotelLocation": "22 Orange Grove Rd, Singapore 258350, Singapore",
+      "cityName": "Singapore",
+      "hotelRating": 4.6,
+      "nearbyAttractions": ["Orchard Road", "Singapore Botanic Gardens", "National Orchid Garden"],
+      "amenities": ["Pool", "Spa", "Restaurants", "Gardens"],
+      "hotelImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/176487374.jpg?k=e4e790bee1355017ec92c0d31cb8ed4eb8e5f80241d1ffbc611dafae24ce74e5&o=&hp=1"
+    },
+    {
+      "hotelName": "The Beverly Hills Hotel",
+      "hotelPrice": 800,
+      "hotelLocation": "9641 Sunset Blvd, Beverly Hills, CA 90210, USA",
+      "cityName": "Los Angeles",
+      "hotelRating": 4.9,
+      "nearbyAttractions": ["Rodeo Drive", "Sunset Strip", "Griffith Observatory"],
+      "amenities": ["Pool", "Cabanas", "Spa", "Polo Lounge"],
+      "hotelImage": "https://www.dorchestercollection.com/media/i2ngtdda/2021_06_bhh_gardens-0103-hr-final.jpg"
+    },
+    {
+      "hotelName": "Hotel Bel-Air",
+      "hotelPrice": 750,
+      "hotelLocation": "701 Stone Canyon Rd, Los Angeles, CA 90077, USA",
+      "cityName": "Los Angeles",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Getty Center", "UCLA", "Sunset Boulevard"],
+      "amenities": ["Swan Lake", "Spa", "Pool", "Gardens"],
+      "hotelImage": "https://cdn.vox-cdn.com/thumbor/CQYmuZu1RdOqrV26n0Qal7rBIpk=/1400x1050/filters:format(jpeg)/cdn.vox-cdn.com/uploads/chorus_asset/file/15481519/bel-air-hotel-exterior.0.0.1505931709.jpg"
+    },
+    {
+      "hotelName": "The Peninsula Beverly Hills",
+      "hotelPrice": 850,
+      "hotelLocation": "9882 S Santa Monica Blvd, Beverly Hills, CA 90212, USA",
+      "cityName": "Los Angeles",
+      "hotelRating": 4.9,
+      "nearbyAttractions": ["Rodeo Drive", "Greystone Mansion", "Academy Museum of Motion Pictures"],
+      "amenities": ["Rooftop Pool", "Spa", "Fine Dining", "Concierge"],
+      "hotelImage": "https://secure.s.forbestravelguide.com/img/properties/the-peninsula-beverly-hills/the-peninsula-beverly-hills-peninsula-front-entrance.jpg"
+    },
+    {
+      "hotelName": "The Ritz-Carlton, Los Angeles",
+      "hotelPrice": 650,
+      "hotelLocation": "900 W Olympic Blvd, Los Angeles, CA 90015, USA",
+      "cityName": "Los Angeles",
+      "hotelRating": 4.7,
+      "nearbyAttractions": ["Crypto.com Arena", "The Broad", "Walt Disney Concert Hall"],
+      "amenities": ["Rooftop Pool", "Spa", "Fine Dining", "City Views"],
+      "hotelImage": "https://lh6.googleusercontent.com/proxy/82QHcJzuLJhQseRBrBztNmShJCB9l5fcn3ar2wWRpgEg0RqWkvRiKJBD1xsmO9oiOs-KR8HaliWd3vbG1aoA619Xb3OSGoxagf53WTvYzrlmLHNOYiQvblm6yvNXb6JrpdPyP6JS3ovI"
+    },
+    {
+      "hotelName": "Waldorf Astoria Beverly Hills",
+      "hotelPrice": 700,
+      "hotelLocation": "9850 Wilshire Blvd, Beverly Hills, CA 90210, USA",
+      "cityName": "Los Angeles",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Rodeo Drive", "Museum of Tolerance", "Hammer Museum"],
+      "amenities": ["Rooftop Pool", "Spa", "Fine Dining", "Personal Concierge"],
+      "hotelImage": "https://waldorfastoriabeverlyhills.com/wp-content/uploads/2018/04/WABH_Exterior_Vignette_0001-3-edit-1080x796.jpg"
+    },
+    {
+      "hotelName": "The Ritz-Carlton, Hong Kong",
+      "hotelPrice": 600,
+      "hotelLocation": "International Commerce Centre, 1 Austin Rd W, West Kowloon, Hong Kong",
+      "cityName": "Hong Kong",
+      "hotelRating": 4.9,
+      "nearbyAttractions": ["Victoria Peak", "Avenue of Stars", "Temple Street Night Market"],
+      "amenities": ["Rooftop Bar", "Spa", "Indoor Pool", "Sky Views"],
+      "hotelImage": "https://cache.marriott.com/is/image/marriotts7prod/rchkkow_00051:Wide-Hor?wid=2880&fit=constrain"
+    },
+    {
+      "hotelName": "Four Seasons Hotel Hong Kong",
+      "hotelPrice": 580,
+      "hotelLocation": "8 Finance St, Central, Hong Kong",
+      "cityName": "Hong Kong",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["IFC Mall", "Star Ferry", "Lan Kwai Fong"],
+      "amenities": ["Pool", "Spa", "Fine Dining", "Harbour Views"],
+      "hotelImage": "https://travelinluxe.discoverhongkong.com/wp-content/uploads/2024/04/Hotel-Exterior-1-1024x767.jpg"
+    },
+    {
+      "hotelName": "The Peninsula Hong Kong",
+      "hotelPrice": 620,
+      "hotelLocation": "Salisbury Rd, Tsim Sha Tsui, Hong Kong",
+      "cityName": "Hong Kong",
+      "hotelRating": 4.9,
+      "nearbyAttractions": ["Victoria Harbour", "Hong Kong Museum of Art", "TST Promenade"],
+      "amenities": ["Rooftop Helipad", "Spa", "Fine Dining", "Afternoon Tea"],
+      "hotelImage": "https://upload.wikimedia.org/wikipedia/commons/e/e1/The_Peninsula_Hong_Kong_%28full_view%29.jpg"
+    },
+    {
+      "hotelName": "Mandarin Oriental, Hong Kong",
+      "hotelPrice": 550,
+      "hotelLocation": "5 Connaught Rd Central, Central, Hong Kong",
+      "cityName": "Hong Kong",
+      "hotelRating": 4.7,
+      "nearbyAttractions": ["Man Mo Temple", "Soho", "PMQ"],
+      "amenities": ["Spa", "Fitness Center", "Fine Dining", "Concierge"],
+      "hotelImage": "https://itinerary.mandarinoriental.com/static/d4cb865574845333a360e68b3187eba6/b3c33/hong_kong_exterior_view_night_04_c0e07182c4.jpg"
+    },
+    {
+      "hotelName": "The Upper House, Hong Kong",
+      "hotelPrice": 590,
+      "hotelLocation": "Pacific Place, 88 Queensway, Admiralty, Hong Kong",
+      "cityName": "Hong Kong",
+      "hotelRating": 4.8,
+      "nearbyAttractions": ["Hong Kong Park", "Peak Tram", "Admiralty"],
+      "amenities": ["Cafe Gray Deluxe", "Fitness Center", "Sky Views", "Personalized Service"],
+      "hotelImage": "https://media.cntraveller.com/photos/611bf5e33e186825295c3306/16:9/w_2992,h_1683,c_limit/upper-house-nov18-press.jpg"
+    }
+  ]
+}
